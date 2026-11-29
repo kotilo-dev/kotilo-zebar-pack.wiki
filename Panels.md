@@ -52,6 +52,8 @@ The forecast comes from Open-Meteo, for the approximate location of your public 
 
 ## Files
 
+![The Files panel at the top, listing main folders and drives](images/files.png)
+
 Browses the folders on your computer. Each row can open the item, copy the file itself, or copy its path.
 
 **Open it:** the **Files** button (folder icon) at the top left of the control centre.
